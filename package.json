@@ -2,6 +2,15 @@
   "name": "express-route-meta",
   "version": "1.0.0",
   "description": "Typed route metadata lookup for Express requests",
+  "keywords": [
+    "express",
+    "expressjs",
+    "routing",
+    "route-metadata",
+    "typescript",
+    "middleware"
+  ],
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=18"

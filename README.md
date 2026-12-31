@@ -2,10 +2,18 @@
 
 Typed, functional lookup of route metadata for Express requests.
 
-## Install
+## Installation
+
+With npm:
 
 ```sh
 npm install express-route-meta
+```
+
+With Yarn:
+
+```sh
+yarn add express-route-meta
 ```
 
 Express is a peer dependency. Express 4 and 5 are supported.

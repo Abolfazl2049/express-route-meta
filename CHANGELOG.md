@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/Abolfazl2049/express-route-meta/compare/v1.0.0...v1.1.0) (2026-12-31)
+
+### Features
+
+* update README, package.json, and package-lock.json for version 1.0.0 and add LICENSE file ([4d42341](https://github.com/Abolfazl2049/express-route-meta/commit/4d42341195629a94346db2facb921a725f64cf17))
+* update README, package.json, and package-lock.json for version.... ([eda1e05](https://github.com/Abolfazl2049/express-route-meta/commit/eda1e05a713529aba387c2b5227eec7bb5acd9f6))
+
 # 1.0.0 (2026-12-31)
 
 ### Features
